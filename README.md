@@ -48,8 +48,9 @@ print(report)
 ## 📁 Project Structure
 
 ```
-hk-ipo-analyzer/
+hk-ipo-analyst2/
 ├── README.md                          # 中英文文档 + 快速开始
+├── SKILL.md                           # AI Agent 操作指南（Hermes/OpenClaw/Claude Code/Codex 通用）
 ├── requirements.txt                   # 依赖清单
 ├── setup.py                           # pip install -e . 可安装
 ├── .gitignore
@@ -65,8 +66,9 @@ hk-ipo-analyzer/
 │   └── examples/
 │       └── example_usage.py           # 使用示例
 │
-└── docs/
-    └── SKILL.md                         # AI Agent操作指南
+└── scripts/                           # Hermes skill 辅助脚本
+    ├── ipo_analyzer.py
+    └── ipo_search.py
 ```
 
 ---
@@ -76,7 +78,7 @@ hk-ipo-analyzer/
 | Agent | 调用方式 | 示例 |
 |-------|---------|------|
 | **Hermes/OpenClaw** | 加载skill，按SKILL.md流程执行 | `/skill ipo-analyzer` → 提问 |
-| **Claude Code** | 读取SKILL.md，按分析步骤执行 | `直接读取 docs/SKILL.md` → 执行 |
+| **Claude Code** | 读取 SKILL.md，按分析步骤执行 | `直接读取 SKILL.md` → 执行 |
 | **Codex** | 同上 | `读取SKILL.md并执行分析流程` |
 | **Python/CLI** | 调用模块API | `from hk_ipo_analyzer import IPOAnalyzer` |
 
